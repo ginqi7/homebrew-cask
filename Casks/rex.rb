@@ -8,7 +8,7 @@ cask "rex" do
   homepage "https://www.superlogical.com/rex"
 
   auto_updates true
-  depends_on macos: :sequoia
+  depends_on :macos
 
   app "Rex.app"
 

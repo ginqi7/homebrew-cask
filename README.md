@@ -34,6 +34,7 @@ brew upgrade --cask
 | `fcitx5-rime` | Fcitx5 Rime macOS | fcitx5 macOS 安装器（Rime 输入法） |
 | `font-tsanger-jinkai04-w04` | 仓耳今楷04-W04 | 中文字体 |
 | `hhkb-studio-keymap-tool` | HHKB Studio Keymap Tool | HHKB Studio 键盘改键工具（pkg 安装） |
+| `hopiris` | Hopiris | sing-box 菜单栏伴侣工具 |
 | `ikey-mouse` | iKeyMouse | 键鼠辅助工具 |
 | `qview` | qView | 轻量极简图片浏览器 |
 | `recontrol` | Recontrol | 用游戏手柄控制 macOS |
