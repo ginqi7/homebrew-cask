@@ -42,6 +42,7 @@ brew upgrade --cask
 | `rex` | Rex | 基于 libghostty 的终端，支持跨设备持久会话 |
 | `sideloadly` | Sideloadly | iOS 应用侧载工具 |
 | `smartmediacutter` | Smart Media Cutter | 快速精确的视频剪切工具 |
+| `tinykoe` | TinyKoe | 极简 macOS 按住说话听写工具（missuo 出品） |
 | `supercharge-trial` | Supercharge Trial | Supercharge 试用版 |
 | `wechat@3.8.10` | WeChat 3.8.10 | 微信指定历史版本 |
 
