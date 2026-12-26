@@ -1,6 +1,6 @@
 cask "hopiris" do
-  version "0.2.1"
-  sha256 "2461d17d743fc053f8f0225e183110c93d08307155dfc7b3fea74a7563f35d05"
+  version "0.2.3"
+  sha256 "b5e7cdd31d74cc4ef91faca0c9f731ed1f2cfe4f6ee0c0ce2df611bc9b9c0b61"
 
   url "https://github.com/LuciusChen/hopiris/releases/download/v#{version}/Hopiris-#{version}-macOS-arm64.dmg"
   name "Hopiris"
